@@ -160,20 +160,20 @@
     {
      "q": "Laquelle de ces fibres boit le plus d'humidité ?",
      "options": [
-      "Polyester",
       "Viscose",
-      "Acrylique"
+      "Acrylique",
+      "Polyester"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "La viscose : 11 % de reprise d'humidité, contre 2 % pour l'acrylique et 0,4 % pour le polyester (table des douanes japonaises).",
      "ko": "Non : c'est la viscose, 11 %. L'acrylique n'en reprend que 2 % et le polyester 0,4 %."
     },
     {
      "q": "Combien d'eau la peau perd-elle par jour sans sueur visible ?",
      "options": [
-      "Environ 40 mL",
+      "Environ 4 litres",
       "Environ 400 mL",
-      "Environ 4 litres"
+      "Environ 40 mL"
      ],
      "bonne": 1,
      "ok": "Environ 400 mL : c'est l'approximation donnée par les manuels de physiologie.",
@@ -258,11 +258,11 @@
     {
      "q": "Dans l'étude Fibers 2026, quel tissu ne dégage presque pas de chaleur au mouillage ?",
      "options": [
-      "Laine mérinos",
+      "Polyester",
       "Viscose",
-      "Polyester"
+      "Laine mérinos"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Le polyester : il n'est pas hygroscopique, sa réponse exothermique est négligeable.",
      "ko": "Non : c'est le polyester. La laine et la viscose dégagent de la chaleur au mouillage."
     }
@@ -330,8 +330,8 @@
     {
      "q": "Laquelle de ces fibres n'est pas synthétique ?",
      "options": [
-      "Polyester",
       "Acrylique",
+      "Polyester",
       "Viscose"
      ],
      "bonne": 2,
@@ -351,11 +351,11 @@
     {
      "q": "Quelle fibre a été inventée en 1958 par Joseph Shivers chez DuPont ?",
      "options": [
-      "L'élasthanne",
       "La viscose",
-      "Le polyester"
+      "Le polyester",
+      "L'élasthanne"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "L'élasthanne (spandex), capable de s'étirer jusqu'à cinq fois sa longueur.",
      "ko": "Non : c'est l'élasthanne. La viscose date des années 1890."
     }
@@ -583,22 +583,22 @@
     {
      "q": "À qui appartient la marque HEATTECH ?",
      "options": [
-      "À Toray",
       "À Fast Retailing",
-      "À Mizuno"
+      "À Mizuno",
+      "À Toray"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "À Fast Retailing, la maison mère d'Uniqlo : Toray le précise dans son historique.",
      "ko": "Non : HEATTECH est une marque déposée de Fast Retailing, pas de Toray."
     },
     {
      "q": "Quelle année Toray donne-t-elle pour la signature du partenariat stratégique avec Uniqlo ?",
      "options": [
+      "2013",
       "2003",
-      "2006",
-      "2013"
+      "2006"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "2006, en juin. Uniqlo Japon, lui, parle de 2003 pour la naissance de Heattech.",
      "ko": "Non : 2006. 2003 est l'année donnée par Uniqlo Japon pour la naissance du produit."
     },
@@ -705,11 +705,11 @@
     {
      "q": "Combien de pièces Heattech Uniqlo a-t-il vendues dans le monde en 2008 ?",
      "options": [
-      "8 millions",
       "28 millions",
+      "8 millions",
       "128 millions"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "28 millions, selon le communiqué d'Uniqlo du 5 novembre 2009.",
      "ko": "Non : 28 millions. 130 millions est un objectif visé pour 2012."
     }
@@ -763,11 +763,11 @@
     {
      "q": "Laquelle de ces phrases est une revendication de marque ?",
      "options": [
+      "« Brevet publié en 2002 »",
       "« 2,25 fois plus chaud »",
-      "« 21 % de viscose »",
-      "« Brevet publié en 2002 »"
+      "« 21 % de viscose »"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "« 2,25 fois plus chaud » : un calcul d'Uniqlo à partir de valeurs clo, sans test indépendant.",
      "ko": "Non : c'est le « 2,25 fois plus chaud ». La composition est sur l'étiquette et le brevet est consultable."
     },
@@ -784,11 +784,11 @@
     {
      "q": "Quel test indépendant a comparé des sous-vêtements Wed'ze et Icebreaker en 2015 ?",
      "options": [
-      "Öko-Test",
       "Que Choisir",
-      "Wirecutter"
+      "Wirecutter",
+      "Öko-Test"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Öko-Test (Allemagne), qui a mesuré l'isolation et analysé des substances. Uniqlo n'y figurait pas.",
      "ko": "Non : Öko-Test. Je n'ai trouvé aucun test Que Choisir sur les sous-vêtements thermiques."
     }
@@ -860,11 +860,11 @@
     {
      "q": "À quel prix s'attendre pour un haut thermique Wedze BL 500 chez Decathlon, le 30/11/2026 ?",
      "options": [
-      "Environ 16 €",
       "Environ 45 €",
+      "Environ 16 €",
       "Environ 90 €"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "15,99 € : c'est le prix lu sur decathlon.fr, pour un haut 91 % polyester et 9 % élasthanne.",
      "ko": "Non : environ 16 € (15,99 €). Les 90 € ressemblent plutôt à un haut en mérinos."
     },
@@ -881,11 +881,11 @@
     {
      "q": "Quelle marque a lancé le Thermolactyl en 1953 ?",
      "options": [
+      "Gunze",
       "Damart",
-      "Mizuno",
-      "Gunze"
+      "Mizuno"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Damart, à Roubaix, fondée par la famille Despature.",
      "ko": "Non : Damart. Mizuno et Gunze sont japonais."
     }
@@ -939,11 +939,11 @@
     {
      "q": "Quelle température maximale de lavage l'étiquette française d'Uniqlo indique-t-elle pour un Heattech ?",
      "options": [
-      "30 °C",
       "40 °C",
+      "30 °C",
       "60 °C"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "40 °C maximum, cycle délicat, sans nettoyage à sec et sans sèche-linge.",
      "ko": "Non : 40 °C maximum, en cycle délicat."
     },
@@ -960,11 +960,11 @@
     {
      "q": "Quel tissu a relâché le plus de fibres par lavage de 6 kg dans l'étude de 2016 ?",
      "options": [
+      "Mélange polyester-coton",
       "Acrylique",
-      "Polyester",
-      "Mélange polyester-coton"
+      "Polyester"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "L'acrylique, environ 730 000 fibres, devant le polyester (environ 500 000) et le mélange polyester-coton (environ 138 000).",
      "ko": "Non : l'acrylique, environ 730 000 fibres. Le mélange polyester-coton en relâche le moins."
     }
@@ -1045,8 +1045,8 @@
      "q": "Que faut-il lire en premier sur une pièce « Extra Chaud » ?",
      "options": [
       "Le nom complet",
-      "Le prix seul",
-      "La couleur"
+      "La couleur",
+      "Le prix seul"
      ],
      "bonne": 0,
      "ok": "Le nom complet : « Extra Chaud » peut désigner une pièce en coton ou en cachemire mélangé.",
@@ -1123,11 +1123,11 @@
     {
      "q": "À quel prix Uniqlo France vend-il le T-shirt Heattech Ultra Chaud manches longues le 30/11/2026 ?",
      "options": [
-      "19,90 €",
       "29,90 €",
-      "39,90 €"
+      "39,90 €",
+      "19,90 €"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "29,90 €, sans promotion, d'après la fiche d'Uniqlo France.",
      "ko": "Non : 29,90 €. Le 19,90 € est le prix soldé du cachemire mélangé."
     },
@@ -1145,8 +1145,8 @@
      "q": "Combien d'euros valent 1 290 ¥ au cours BCE du 27/11/2026 (174,81 ¥ pour 1 €) ?",
      "options": [
       "Environ 7,38 €",
-      "Environ 12,90 €",
-      "Environ 17,40 €"
+      "Environ 17,40 €",
+      "Environ 12,90 €"
      ],
      "bonne": 0,
      "ok": "1 290 ÷ 174,81 ≈ 7,38 €.",
@@ -1154,5 +1154,6 @@
     }
    ]
   }
- ]
+ ],
+ "_melange": true
 }
