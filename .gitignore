@@ -2,3 +2,4 @@ outils/
 captures/
 brut/
 .DS_Store
+*.bak-*
